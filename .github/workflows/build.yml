@@ -49,7 +49,7 @@ jobs:
 
       - name: Extract ZEEORA source
         run: |
-          unzip -q ZEEORA-0.9.0-APPLE-EXPERIENCE-ANDROID-SOURCE.zip -d source
+          unzip -q "ZEEORA-0.9.0-APPLE-EXPERIENCE-ANDROID-SOURCE(4).zip" -d source
 
       - name: Validate source
         run: |
